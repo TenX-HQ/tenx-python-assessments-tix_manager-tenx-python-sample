@@ -1,0 +1,22 @@
+[
+  { "query": "northstar.io",       "expect_min_results": 1, "note": "email-domain exact match" },
+  { "query": "jamie chen",         "expect_min_results": 1, "note": "exact name match" },
+  { "query": "refund",             "expect_min_results": 1, "note": "ticket title keyword" },
+  { "query": "enterprise renewal", "expect_min_results": 1, "note": "multi-signal phrase" },
+  { "query": "outage",             "expect_min_results": 1, "note": "incident keyword" },
+  { "query": "billing issue",      "expect_min_results": 1, "note": "common support phrase" },
+  { "query": "churn risk",         "expect_min_results": 1, "note": "internal note phrase" },
+  { "query": "SLA breach",         "expect_min_results": 1, "note": "escalation keyword" },
+  { "query": "alex rivera",        "expect_min_results": 1, "note": "overlapping name" },
+  { "query": "jordan kim",         "expect_min_results": 1, "note": "overlapping name" },
+  { "query": "apexcloud",          "expect_min_results": 1, "note": "company/domain fragment" },
+  { "query": "data migration",     "expect_min_results": 1, "note": "ticket/note keyword" },
+  { "query": "onboarding blocked", "expect_min_results": 1, "note": "note phrase" },
+  { "query": "security concern",   "expect_min_results": 1, "note": "escalation note" },
+  { "query": "expansion opportunity", "expect_min_results": 1, "note": "upsell signal" },
+  { "query": "downtime incident",  "expect_min_results": 1, "note": "incident note" },
+  { "query": "morgan patel",       "expect_min_results": 1, "note": "overlapping name" },
+  { "query": "contract expiry",    "expect_min_results": 1, "note": "renewal signal" },
+  { "query": "veridian",           "expect_min_results": 1, "note": "domain keyword" },
+  { "query": "support backlog",    "expect_min_results": 1, "note": "ops note phrase" }
+]

@@ -1,0 +1,11 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install deps in a separate layer so they're cached unless pyproject.toml changes
+COPY pyproject.toml README.md ./
+COPY backend/ ./backend/
+
+RUN pip install --no-cache-dir -e ".[dev,seed]" && pip install --no-cache-dir tenx-ai
+
+ENV PYTHONPATH=/app/backend
